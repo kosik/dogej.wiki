@@ -8,7 +8,7 @@ In terms of OSI model, Dogecoin-core node it is a system service, accepting requ
 
 `dogecoin-cli -rpcconnect=127.0.0.1 -rpcuser=userName -rpcpassword=password getblockchaininfo`
 
-The response will contain description regarding on each particular method.
+The response will contain API description on each particular method.
 
 
 Here is an example how to send command to your node by HTTP protocol:
@@ -18,4 +18,10 @@ Here is an example how to send command to your node by HTTP protocol:
 
 I would recommend to use HTTP, because it is HTTP POST request, such way would be more secure. 
 
-curl utility is OK for smoke-tests, but more convenient way is through dogeJ library. The library does effectively the same as above mentioned plain CLI commands. Plus 
+curl utility is OK for smoke-tests, but more convenient way is through dogeJ library. The library does effectively the same as above mentioned plain CLI commands. Plus the library serialize and desalinize request/response into java objects automatically. So you do not need to focus on transport routine anymore. 
+
+You can find more details on how to configure library on the main page. Each method of the library is documented with the execution responses from CLI like above. This means if you imported the lib into your project, you can simply see the API documentation, instead launching commands and investigating the output. 
+
+
+That is it!
+ 
